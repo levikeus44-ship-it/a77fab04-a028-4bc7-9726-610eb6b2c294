@@ -1,0 +1,828 @@
+{
+  "version": "1.0",
+  "tool": "website_one_page",
+  "seed_url": "https://discord.com",
+  "seed_origin": "https://discord.com:443",
+  "seed_host": "discord.com",
+  "final_url": "https://discord.com/",
+  "final_host": "discord.com",
+  "origin_lock_mode": "host_only",
+  "captured_at": "2026-06-03T12:18:37.953979Z",
+  "base_href_used": false,
+  "base_href_value": null,
+  "budgets": {
+    "max_pages": 1,
+    "max_assets": 200,
+    "max_assets_per_page": 200,
+    "max_redirects": 5,
+    "max_css_import_depth": 2,
+    "max_html_bytes": 2097152,
+    "max_css_bytes": 1048576,
+    "max_asset_bytes": 104857600,
+    "max_total_asset_bytes": 52428800
+  },
+  "budgets_used": {
+    "pages": 1,
+    "assets": 52,
+    "total_asset_bytes": 6686873
+  },
+  "counts": {
+    "html_pages": 1,
+    "assets_total": 196,
+    "assets_included": 52,
+    "assets_excluded": 144
+  },
+  "excluded": [
+    {
+      "url": "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.discordapp.com/assets/homepage/1.m4a",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.discordapp.com/assets/homepage/2.m4a",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.discordapp.com/assets/homepage/3.m4a",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.discordapp.com/assets/homepage/4.m4a",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.discordapp.com/assets/homepage/5.m4a",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.discordapp.com/assets/homepage/6.m4a",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.localizeapi.com/localize.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763b611120b46189e164b4a_Discord_Website_Refresh_EN-poster-00001.jpg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763b611120b46189e164b4a_Discord_Website_Refresh_EN-transcode.mp4",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763b611120b46189e164b4a_Discord_Website_Refresh_EN-transcode.webm",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763b9f56c9bf69e5e914cd5_Discord_Refresh_Activities_EN-poster-00001.jpg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763b9f56c9bf69e5e914cd5_Discord_Refresh_Activities_EN-transcode.mp4",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763b9f56c9bf69e5e914cd5_Discord_Refresh_Activities_EN-transcode.webm",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763ba683086419cf7bfb7fb_Discord_Refresh_Platforms-poster-00001.jpg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763ba683086419cf7bfb7fb_Discord_Refresh_Platforms-transcode.mp4",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6763ba683086419cf7bfb7fb_Discord_Refresh_Platforms-transcode.webm",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6787b62a9742f59453ba8919_Discord_Websote_Refresh_Emojis2_EN-poster-00001.jpg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6787b62a9742f59453ba8919_Discord_Websote_Refresh_Emojis2_EN-transcode.mp4",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F6787b62a9742f59453ba8919_Discord_Websote_Refresh_Emojis2_EN-transcode.webm",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F683a317f73a44ea577535c09_Homepage_Hop-In_EN-poster-00001.jpg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F683a317f73a44ea577535c09_Homepage_Hop-In_EN-transcode.mp4",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F683a317f73a44ea577535c09_Homepage_Hop-In_EN-transcode.webm",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F683a3195524ad05044d126c9_Homepage_AroundToChill_EN-poster-00001.jpg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F683a3195524ad05044d126c9_Homepage_AroundToChill_EN-transcode.mp4",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2%2F683a3195524ad05044d126c9_Homepage_AroundToChill_EN-transcode.webm",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6257bf8b5ba300233705a542_en.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6257c2a1e7544e303083b2b1_bolg.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f125430509b9016776_ko.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f1254305732a01676d_cs.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f13fcb6e76c05b504e_hi.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f14edab152b8959405_lt.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f14edab1b0029593fc_es-ES.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f1544a7ab7c66e9ccb_fr.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f16128094022db6768_da.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f17c26b5fe5a53876f_el.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f1921c0cf82fc59da7_fi.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f19e6ac41dcce39561_hu.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f1aeebe9064763c90c_hr.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f1bd099a25f8f77ea4_it.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f1c50496ce73c40d99_de.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f1e819841940bec47d_ja.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f33fcb6ea5c95b5069_zh-TW.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f36e94d725ce411ab6_ro.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f37c26b54f6a53877f_uk.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f37c26b5e22453877d_no.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f39e6ac4c46ce39566_ru.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f3c504963019c40db7_pl.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f3d809bc2503e62bec_pt-BR.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f3e00ff80959abff2a_nl.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f465c529bf26e211a1_th.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f49e6ac45f35e39568_zh-CN.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f49e6ac47674e39567_sv-SE.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f4e819840d89bec4d2_vi.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62cb46f4e819848178bec4d1_tr.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62d01c2078d11b68a1633276_Rectangle%201%20(3",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62fddf0fde45a8baedcc7ee5_847541504914fd33810e70a0ea73177e%20(2)-1.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/65a4fe4152ae5860036dadf1_tiktok.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/65a4fe4173c1df8be608c8a2_facebook.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/65a4fe4237b6a1c4fa714f76_x.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/65a4fe42d907d27f3dead7a0_instagram.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/65a4fe42d907d27f3dead7ad_youtube.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/661f9dcf53591e4046ea40e8_art-product-featured%20(1)-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/661f9dcf53591e4046ea40e8_art-product-featured%20(1).webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6620d9036aad92a48a009ddb_art-product-featured%20(1).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6620ec7544fa3849c3cb27fc_party_wumpus.gif",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/662630272724e61320fb7ee2_WUMPUS.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66263062e1fb458b0803dbe6_WUMPUS-pl.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6630bc0fe938efc69a900a3a_Art.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/663361fab0387e34d5aae65e_Men%20(1)-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/663361fab0387e34d5aae65e_Men%20(1).webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6633620bd19f5f363e7d1823_woman-bottom-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6633620bd19f5f363e7d1823_woman-bottom.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6633621b9b5c83e2ee57271f_woman-top-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6633621b9b5c83e2ee57271f_woman-top.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66349b219b15d5875c1e47bf_Property%201%3Dstar_lg.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66349b3378e1057faaf58ac5_Property%201%3Dstar_m.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66349c8a486afee7b4b834b6_Property%201%3Dstar_sm.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6634cb38dc3cb7acca8fa801_BKG-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6634cb38dc3cb7acca8fa801_BKG.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6634ceb1970de13881b1bfd4_Art-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6634ceb1970de13881b1bfd4_Art.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6638bcb99c2b8dc14e6f67fd_Discord_Website_Refresh_Platforms-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6638bcb99c2b8dc14e6f67fd_Discord_Website_Refresh_Platforms.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6638bdbd1150b7c8509fb2be_Discord_Website_Refresh_SameRoom-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6638bdbd1150b7c8509fb2be_Discord_Website_Refresh_SameRoom.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6641da5484ffb72b9ad73f01_Clyde.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6641da60031c61b5df8ff50b_Clyde-Shadow.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664723da0a2e6be98fa5216b_Discord_Website_Refresh_Emojis%2BSoundboard-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664723da0a2e6be98fa5216b_Discord_Website_Refresh_Emojis%2BSoundboard.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664723da372be4a12a3dc9df_Discord_Website_Refresh_Hop-In-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664723da372be4a12a3dc9df_Discord_Website_Refresh_Hop-In.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664723da94dd30e64e74357a_Discord_Website_Refresh_StatusHover-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664723da94dd30e64e74357a_Discord_Website_Refresh_StatusHover.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664723dbe91e5ee8db15cfe7_Discord_Website_Refresh_Activities-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664723dbe91e5ee8db15cfe7_Discord_Website_Refresh_Activities.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664754815450cb39bca27b05_Smoke.gif",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664b167375be889038da5624_Property%201%3Dstar_m.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664b170f1a3ff24179d84bfb_Property%201%3Dstar_lg.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664dac894dc189990b0c7a53_dis_icon_Rupee_01%201.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664f241c29359dccfb0ff0c5_Party%20Wumpus.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664f27d23048834acf0c3117_art-3-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/664f27d23048834acf0c3117_art-3.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/665786b8a93285bff36e194e_discord-mark-white%202.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66e15958db56b5a91218f5e9_Chevron%20Down.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66e278299a53f5bf88615e90_Symbol.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66e2c5a476e29535c2465b24_Chevron%20Down.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66e90ab9506850e8a5dd48e3_Discrod_MainLogo.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729d372eed9e3f4c2da82dc_Egg%20(1).webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729d519a38959fc5dcc329a_Box.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729d594f586de43b73bfdf9_Clyde%20Cube.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729d6e22696ebd39c002e21_Set%203%203.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729d76b04ef7312d3dfd2fd_Set%202%204.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729d84197169276c6426a4b_Set%203%204.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729dc6215aff5ed59997842_Wumpus%C2%A0%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729dc6215aff5ed59997842_Wumpus%C2%A0%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729dcb95107159dc7e52855_Wumpus-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729dcb95107159dc7e52855_Wumpus.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6729ea7f867e2d8c602ee82e_Sports_Girl_Melanie_v01%20copy%201.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/672a05ddd346501810640d92_Witch%20(1).png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/675005dc03927e9683fcaaee_Footer-p-500.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/675005dc03927e9683fcaaee_Footer.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/678a4aae3ee9f2e87506de82_Clyde%20(1).webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/678a4b31695af76b1f713594_Discord_Nelly_Pose2_Flying%201.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/678a4c12dbf6be5d792aa920_Clyde%20Cube.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/678a4dee303240abdd278abf_Egg.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/678a4e92695af76b1f7487a3_Set%201%2015.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ac9b4644222140ae614b06_Wordmark.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67d00cf7266d2c75571aebde_Example.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ece93be2524af5cf14dc1c_Logo-black-bg.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ed8194f41d7d8eade32c90_Logo.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/683dd52d4c9254eada79dd11_Discord%20Boy.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/683e0f99bf66ed8e1d55ff2c_Leaning%20Girl%2003.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6841ca4c5468891aedebb224_homepage-hero-mobile-858x803-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6841ca4c5468891aedebb224_homepage-hero-mobile-858x803.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/css/discord-2022.shared.5bb82d829.min.css",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/js/discord-2022.ca3dc510.e7fad58233e1016c.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/js/discord-2022.schunk.0c1798b14bce8879.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/js/discord-2022.schunk.22b828e28e7d2015.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/js/discord-2022.schunk.be449a84c1749019.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/js/discord-2022.schunk.c42549641b7d4501.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6257adef93867e50d84d30e2",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://hubspotonwebflow.com/assets/js/form-124.js",
+      "reason": "cross_origin_blocked"
+    }
+  ],
+  "mapping": {
+    "https://discord.com/w/assets/48ff1d8493afc2ad9d9fbafec461bec4ced2be3a/styles.css": {
+      "local_path": "assets/ed34e254422c4f5441c1938dc14c807ae92b5b999e54504a72232baeb4b5b886.css",
+      "content_type": "text/css"
+    },
+    "https://discord.com/w/assets/latest/05422eb499ddf5616e44a52c4f1063ae.woff2": {
+      "local_path": "assets/d0624bc66e6f29e7ceab1201aaf539055cdb3ec7dd226f9888dc21aa4e64b6e7.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/127465eff7b4a91feb3f8ac7f3cb2bde.woff2": {
+      "local_path": "assets/fd1b6a5c6c12ef7dcf2daff538decbb91c6a2c480c8a871f74f8409683302605.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/12d1fdcd37780f8db6504f926a11b2cc.woff2": {
+      "local_path": "assets/fe71e03d59fd08253d3d7a88757d189b982e7ad22cd7693daa1916495353b34b.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/17bf6b1c912399ef0f05742315932aae.woff2": {
+      "local_path": "assets/1cf21ffd2e1bffd5f54c0a005ad232ab586a67e57bf8ff1523fc57f2410e3c4e.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/1a18189c2a3c610379e5cdb77ffb044b.woff2": {
+      "local_path": "assets/8f5a143ca54016c753d38315af9fc0c8b2206f7b6fb2d58e7c994820d3760771.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/1ac46f07e44e1d6020a4b6b19e34c844.woff2": {
+      "local_path": "assets/2dbd6b23c9472c3d65b560a673a90d3edb1d659493e14337a3d0f9833fe54eb7.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/22c37159391fd87080c4915b5b1f5a3d.woff2": {
+      "local_path": "assets/7298ffa30bdc0305c2e73432f67733a2a7b29137d1970ac2000736df686a380a.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/281bba49537cf936d1a0df10fb719f63.woff2": {
+      "local_path": "assets/b3de25b343b98b70b0f09ff82b91c5ebd460d3c30499cfcd14e18be039a6fe3f.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/297a3c6b5d3bb052f335e3b2ec7a7b26.woff2": {
+      "local_path": "assets/c803073b95b86205404df08134f38a590ff6d3ad7a7993ce19b8798e47151ae7.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/36675ada27ae82c88b9a6b796f127c59.woff2": {
+      "local_path": "assets/32bfc20756766c6365f4448f479b73612d391bf905c478270269d43295368ce2.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/39f5b8cc45f61451dd5e676e753af992.woff2": {
+      "local_path": "assets/06101264469ab8fbb6b40c5af9652f5aee9d34b25f9b16cc485a733d41943625.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/3ac6d283c6069d896826889498d95d02.woff2": {
+      "local_path": "assets/126c157eb7d5333af9ad0aa1aff3657bb198bed197086aae43023a1a3dd9c700.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/3c0aa7f9d47d6a96b14ecada461ccf0e.woff2": {
+      "local_path": "assets/015d8c2b09e4ed491cf026d0b499bf5932adb97dab46744f09cbc8644c0d1b4c.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/3d07f5abf272fbb5670d02ed687453d0.woff2": {
+      "local_path": "assets/801d4d5a67b805a4c638e5891fa54aba780b8d172210ff94a4cc388edd396118.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/3d6549bf2f38372c054eafb93fa358a9.woff2": {
+      "local_path": "assets/01c74380df79a2855f8e31a14e3dc9a7e8ff52a3349692d1c357be4adb3c4f16.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/412f5d9534ce2a2e1a1ae9b746bca5b5.woff2": {
+      "local_path": "assets/9c43b4344775721976d0aaf4c1a92f3fdc1e36a271f1f47b8e7b9ba409404f45.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/4d97aee9efcd081ec5fabbd67c4f7c14.woff2": {
+      "local_path": "assets/7e6b48ae4d8c785d4c2320b0e384a4a35f70641efc7d6985fb6b83f7db7a1719.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/4e4d21a1c3588d6d0be7a08efdac3d51.woff2": {
+      "local_path": "assets/b634e69f7aa8ab048518dae1d89b342db7de2ccd1f5def780d073cec06c70eb7.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/545fc7c9382e7ac832d193a6f148ada0.woff2": {
+      "local_path": "assets/09042f622d7ce55cc85576685b0e1646ec2e08ab74efd8a59097097008647d6a.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/58a5d7aa321ee476b44905ff8a4e282a.woff2": {
+      "local_path": "assets/f0fdc3405d357e355115494ae012881f302da9809df214dd0fbbf56dbe5d3e6e.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/5b558dbb0bb5347a9883248ec2f48be3.woff2": {
+      "local_path": "assets/cc7394b04c4737fb870b7c1d9321a99d4ed9cfd672ba39df5ff9374bcc444c77.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/5c08a4f4f3a817a000fe21a079c7f8c1.woff2": {
+      "local_path": "assets/bbe3063e3e14f2d7cfadaacf53cb32a871f6587938a2e76f157dd0268b8afb0d.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/5fe84870302b1c0b29397e03b86b92aa.woff2": {
+      "local_path": "assets/91a99d997f1000e6eed4790e92d868e3a1334b894e89992d2c417acbdbdb594b.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/6377fa6ffb0f1ff972155330cc6f667c.woff2": {
+      "local_path": "assets/69a13d282409a80aca6a572703d7ddcca6a2fd6515463ffc4510796af21457d1.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/647ec46d3c58d20ac9e0f8275b5fa515.woff2": {
+      "local_path": "assets/d27ad8ccf966b9428b25054c023975962a8c6ed3729041ff6ab7d99e5ca03761.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/67184d051f9979f01ea1e8466d4d2cda.woff2": {
+      "local_path": "assets/e11be42a7182ade04e14a8342c99f14b0bca0f216ae6c901da40726380fa0ab4.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/69f89284a88e400b588d580b6249d720.woff2": {
+      "local_path": "assets/fdb0d157bd237d0ea0e44bf1b79983b8bb3b6676803447d12cef0f2fb1cdb702.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/71d3e9dc2bcb8e91225ba9fab588c8f2.woff2": {
+      "local_path": "assets/11acdc8b635943ee5de94edd51cdb50e60dbd27b9dc4a2a0fe026d208144fccb.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/795347423b789cbdbcd959303849669a.woff2": {
+      "local_path": "assets/efb9aea64a786240a8b43d1c5b7217b39db1e8948482f31b504178c30d140817.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/7cf1be7696bf689b97230262eade8ad8.woff2": {
+      "local_path": "assets/6cf89568944ad3cd8aa4880e41d3fa95b10fed499e664ec88210bd1566858d39.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/7f63813838e283aea62f1a68ef1732c2.woff2": {
+      "local_path": "assets/175fa4918277540930532698c367b99754f197e5d2170ecb63c1a8ec49db1aa0.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/980082c4328266be3342a03dcb37c432.woff2": {
+      "local_path": "assets/c463ccb62bde6241a3d26f7e6a25130ac524ee276cdaabf5e42a9ed20cde5c19.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/a2a248f78d12dd5b842930bda7036302.woff2": {
+      "local_path": "assets/580028949764a6db16581797dbac3a47e317790e42891d348f45d4cca4febda4.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/a6f145c7d25de52895579fad8b45265b.woff2": {
+      "local_path": "assets/3f117e56fabf801d908e97d2359887a28c211a546dd63b228b408b797af62c76.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/b3625a8ecf272987eff367aaee1d74dc.woff2": {
+      "local_path": "assets/9515a807913f0e2bcee2017f93f7e800922792a72f57ef4b211c14d32ec37b1d.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/b5ebc919bdce2ce021544cd67c86632a.woff2": {
+      "local_path": "assets/ce2ab21becf60efb5e1cf06226cf0309a6adf2168758df891d8be9e8a5ed67ad.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/bd08913498fc41b4d60511fffdc34172.woff2": {
+      "local_path": "assets/42617d810b9ab4ef0ce9426dd24b081f9cc66eff48ead38c87e057f7d2030f87.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/cb84800ecf6a55a9582994c5ecd80e10.woff2": {
+      "local_path": "assets/f19d22fc10ad215206e3d3503663d497a0ebdeea66fc00ab4c896643ddfa5037.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/cc737e826485f25e3e2c9d6f28db5fc0.woff2": {
+      "local_path": "assets/f0f8fab2f8cf061362a86eb9996d3ac6e86cce4e2c53d06d5b41edadd85156b6.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/d295c40af6fca08f8e0eb5425351f431.woff2": {
+      "local_path": "assets/beb008a510a9312c93c56041079042bd0c3c1475b54db44a6ad75f7ce2845019.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/d6db7b5639c7ed70f8b582984dda6c62.woff2": {
+      "local_path": "assets/f7672971bd49f576ceb8a18016514fe3ac905bf7d64550254fc5c36c3e9c7c49.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/d77a0ad30ebe6d0e76a02f7836218bd9.woff2": {
+      "local_path": "assets/aa842dc0a33304167a3feeb08c407b9b45605f338b831f390111db05bdee55c1.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/d7fc5bc613a01b40855b93930b933723.woff2": {
+      "local_path": "assets/2d7942bb2dfdd50145616df2ecf4e47b79561f56de3a69605d33bb76b5478d1e.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/d9b0aabb79e7d8b3b14789ebd534f158.woff2": {
+      "local_path": "assets/bb65c678c6fdb7429cde5a54f43f4b83f60a94d66ba0c1063f1a4e78b1878158.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/db985aaa3c64f10506d96d876e350d47.woff2": {
+      "local_path": "assets/c59912590e6142f2cd1e5ee857e4fe6e821fe45e968ea2064640631a68672551.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/df2e80b3f58be70878b2f837dee52e8d.woff2": {
+      "local_path": "assets/e8787a085f256b2feea09705c11012a0b5a95128a2f1e52889394a1cce822984.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/e55012627a8f6e7203b72a8de730c483.woff2": {
+      "local_path": "assets/a5468b3023f34dcf9732e307e0ee20864e8d14382187e5463237b66d0ae17bf7.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/f5aba5511523dcae97748a1b35bbffe8.woff2": {
+      "local_path": "assets/a0014dbc43ca6631b59423fc7477b749b3778b9e3bd5475a9e7350301a99c66d.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/f9bf0f65660d23c6f359d22720fc55ae.woff2": {
+      "local_path": "assets/1f791f485c090fb39e0b7b67ec6f530bdfc17b04e144781130713d2ec5415966.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/fed4127170421897b0d92ebc6c6ca5a7.woff2": {
+      "local_path": "assets/e24d916193d9ba6732d4fdcff0c20294b0454c0b27c31428a55451667828a452.bin",
+      "content_type": "font/woff2"
+    },
+    "https://discord.com/w/assets/latest/ff5eccde83f118cea0224ebbb9dc3179.woff2": {
+      "local_path": "assets/6bf7e86d108085f63eaa68299fee18b0baa2236268ec5d86f06eba9378714410.bin",
+      "content_type": "font/woff2"
+    }
+  },
+  "heuristics": {
+    "script_src_count": 18,
+    "meaningful_elements": 355,
+    "text_content_length": 4062
+  }
+}
